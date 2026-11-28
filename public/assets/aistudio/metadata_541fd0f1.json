@@ -1,0 +1,6 @@
+{
+  "name": "Sawastik Saree",
+  "description": "Curated traditional, bridal, silk, cotton, and designer sarees from Subhash Bazaar, Tonk, Rajasthan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

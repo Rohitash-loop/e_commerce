@@ -1,0 +1,6 @@
+{
+  "name": "Sawastik Saree",
+  "description": "Curated vintage sarees—Banarasi, Kanjeevaram, Patola, Chanderi & Paithani—with integrated payment gateways, order tracking, and admin management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
